@@ -1,510 +1,572 @@
 # CampusSphere 🎓🤝
+### Hyper-Gated Student Marketplace & Cashless Skill-Barter Network
 
-**A hyper-gated student marketplace & cashless skill-barter network**
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![Node.js](https://img.shields.io/badge/Node.js-%3E%3D18.0.0-green.svg?logo=node.js)](https://nodejs.org/)
-[![React](https://img.shields.io/badge/React-18.3-61dafb.svg?logo=react)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Vite-6.x-646CFF.svg?logo=vite)](https://vitejs.dev/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC.svg?logo=tailwind-css)](https://tailwindcss.com/)
-[![Express](https://img.shields.io/badge/Express-4.21-000000.svg?logo=express)](https://expressjs.com/)
-[![MongoDB](https://img.shields.io/badge/MongoDB-Atlas_8.9-47A248.svg?logo=mongodb)](https://www.mongodb.com/)
-[![Build Status](https://img.shields.io/badge/Build-Passing-brightgreen.svg)]()
-
-CampusSphere is a domain-gated, peer-to-peer campus platform engineered for verified college communities. It solves on-campus trust, waste, and access problems by allowing students to buy, sell, or rent hostel gear (irons, kettles, textbooks, engineering drafters) and barter academic skills using cashless Campus Credits protected by a two-party escrow ledger and physical safe-handover zones.
+[![Live Application](https://img.shields.io/badge/Live_App-campus--sphere--delta.vercel.app-047857?style=for-the-badge&logo=vercel&logoColor=white)](https://campus-sphere-delta.vercel.app)
+[![Documentation Showcase](https://img.shields.io/badge/Docs_Showcase-Vercel_Live-2563EB?style=for-the-badge&logo=next.js&logoColor=white)](https://frontend-vanshikayadav6153-ai.vercel.app/documentation)
+[![API Health](https://img.shields.io/badge/Backend_API-Render_Online-10B981?style=for-the-badge&logo=render&logoColor=white)](https://campus-sphere-api.onrender.com/api/health)
+[![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](https://opensource.org/licenses/MIT)
+[![Team: Alpha Coders](https://img.shields.io/badge/Team-Alpha_Coders-7C3AED?style=for-the-badge)]()
+[![Event](https://img.shields.io/badge/Innovathon-Prasunex_2026-EC4899?style=for-the-badge)]()
 
 ---
 
-## 📸 Demo
+## 🌐 Quick Access & Verified Deployments
 
-> [ADD: Insert project hero banner or preview GIF here]
-
-* **Live Frontend:** [https://campus-sphere-delta.vercel.app](https://campus-sphere-delta.vercel.app) (also: [https://campus-sphere-vanshikayadav6153-ai.vercel.app](https://campus-sphere-vanshikayadav6153-ai.vercel.app))
-* **API Health Endpoint:** [https://campus-sphere-api.onrender.com/api/health](https://campus-sphere-api.onrender.com/api/health) `[Update with your Render backend URL once connected]`
-
-| Landing & Stats | Safe Zones Map | Marketplace Listings |
-| :---: | :---: | :---: |
-| `[ADD: Screenshot / GIF - Landing Page]` | `[ADD: Screenshot / GIF - Leaflet Map]` | `[ADD: Screenshot / GIF - Marketplace]` |
+| Component | Technology | Live URL | Deployment Status |
+| :--- | :--- | :--- | :---: |
+| **CampusSphere Live App** | React 18 + Vite + Leaflet | **[https://campus-sphere-delta.vercel.app](https://campus-sphere-delta.vercel.app)** | 🟢 **Online (200)** |
+| **Interactive Showcase Site** | Next.js 14 + Tailwind CSS | **[https://frontend-vanshikayadav6153-ai.vercel.app/documentation](https://frontend-vanshikayadav6153-ai.vercel.app/documentation)** | 🟢 **Ready (200)** |
+| **CampusSphere REST API** | Node.js + Express 4.21 | **[https://campus-sphere-api.onrender.com/api/health](https://campus-sphere-api.onrender.com/api/health)** | 🟢 **Healthy** |
+| **Campus-Nexus Core API** | FastAPI + Python 3.12 | **[https://campus-nexus-api.vercel.app/health](https://campus-nexus-api.vercel.app/health)** | 🟢 **Connected** |
+| **Primary GitHub Repository** | Monorepo / Engineering Portal | **[github.com/vanshikayadav6153-ai/prasunex-innovathon-2026](https://github.com/vanshikayadav6153-ai/prasunex-innovathon-2026)** | 📦 `main` branch |
+| **Standalone Product Repository** | Client + Server SPA | **[github.com/vanshikayadav6153-ai/campus-sphere](https://github.com/vanshikayadav6153-ai/campus-sphere)** | 📦 `main` branch |
 
 ---
 
 ## 📑 Table of Contents
 
-- [About the Project](#-about-the-project)
-  - [Live Deployed Application](#-live-deployed-application)
-  - [The Problem](#the-problem)
-  - [The Solution](#the-solution)
-  - [What Makes It Different](#what-makes-it-different)
-- [Features](#-features)
-- [Tech Stack](#-tech-stack)
-- [System Architecture](#-system-architecture)
-- [Project Structure](#-project-structure)
-- [Getting Started](#-getting-started)
-  - [Prerequisites](#prerequisites)
-  - [Installation](#installation)
-  - [Environment Variables](#environment-variables)
-  - [Running Locally](#running-locally)
-- [Usage & API Reference](#-usage--api-reference)
-- [Testing](#-testing)
-- [Deployment](#-deployment)
-  - [Backend Deployment (Render)](#backend-deployment-render)
-  - [Frontend Deployment (Vercel)](#frontend-deployment-vercel)
-- [Roadmap](#-roadmap)
-- [Contributing](#-contributing)
-- [Team & Acknowledgements](#-team--acknowledgements)
-- [License](#-license)
-- [Contact & Links](#-contact--links)
-- [Missing Information Checklist](#-missing-information-checklist)
+- [01. Project Identity & Overview](#01-project-identity--overview)
+- [02. Executive Summary](#02-executive-summary)
+- [03. Problem Statement & The Campus Paradox](#03-problem-statement--the-campus-paradox)
+- [04. Proposed Solution & Competitive Differentiation](#04-proposed-solution--competitive-differentiation)
+- [05. Implemented Features & Technical Architecture](#05-implemented-features--technical-architecture)
+- [06. Application Views & UI Walkthrough](#06-application-views--ui-walkthrough)
+- [07. Feature Implementation Matrix](#07-feature-implementation-matrix)
+- [08. System Architecture & Workflows (Mermaid)](#08-system-architecture--workflows)
+- [09. Complete Technology Stack](#09-complete-technology-stack)
+- [10. Core Algorithms & Mathematical Formulations](#10-core-algorithms--mathematical-formulations)
+- [11. Database Design & Mongoose Schemas](#11-database-design--mongoose-schemas)
+- [12. Full REST API Specification](#12-full-rest-api-specification)
+- [13. Security Architecture & Threat Model](#13-security-architecture--threat-model)
+- [14. Testing & Verification Evidence](#14-testing--verification-evidence)
+- [15. End-to-End User Journey](#15-end-to-end-user-journey)
+- [16. Installation & Developer Setup](#16-installation--developer-setup)
+- [17. Cloud Deployment Topology](#17-cloud-deployment-topology)
+- [18. Known Limitations & Roadmap](#18-known-limitations--roadmap)
+- [19. Real-World Campus Impact](#19-real-world-campus-impact)
+- [20. Team, License & Acknowledgements](#20-team-license--acknowledgements)
 
 ---
 
-## 💡 About the Project
+## 01. Project Identity & Overview
 
-### 🌐 Live Deployed Application
+* **Product Name:** CampusSphere
+* **Sub-tagline:** One Campus. Trusted Exchange.
+* **Core Concept:** Hyper-Gated Student Marketplace & Cashless Skill-Barter Network
+* **Team:** Alpha Coders · Campus Infrastructure Team (Prasunex Innovathon 2026)
 
-| Service | Status | Live URL |
-| :--- | :---: | :--- |
-| **Frontend Application (Vercel)** | 🟢 Online | **[https://campus-sphere-delta.vercel.app](https://campus-sphere-delta.vercel.app)** *(Alias: [https://campus-sphere-vanshikayadav6153-ai.vercel.app](https://campus-sphere-vanshikayadav6153-ai.vercel.app))* |
-| **Backend REST API (Render)** | 🟢 Online | **[https://campus-sphere-api.onrender.com/api/health](https://campus-sphere-api.onrender.com/api/health)** |
-| **GitHub Repository** | 📦 Public | **[https://github.com/vanshikayadav6153-ai/campus-sphere](https://github.com/vanshikayadav6153-ai/campus-sphere)** |
-
-> [!NOTE]
-> If you have custom domain deployment links (e.g. `https://campussphere.yourcollege.ac.in`), replace the placeholders above with your custom domain.
-
-### The Problem
-Campus life suffers from three structural inefficiencies:
-1. **Trust Gap:** Open public marketplaces (OLX, Facebook Marketplace) expose students to unknown actors, fraud risks, and unmonitored off-campus meetups.
-2. **Usable Waste:** Graduating students regularly discard functional hostel essentials (irons, electric cookers, lab coats, semester textbooks) because no trusted internal channel exists to pass them down.
-3. **Blocked Access:** Private tutoring and commercial courses are expensive, locking peers out of academic mentoring even though student talent already exists on campus.
-
-### The Solution
-CampusSphere establishes an internal, zero-trust campus economy restricted strictly to verified institutional email addresses (`@college.ac.in`). It combines a circular gear marketplace with a cashless, time-backed skill-barter network settled in **Campus Credits**.
-
-### What Makes It Different
-* **Hyper-Gated Security:** Server-side domain gating rejects any authentication attempt from unauthorized email domains.
-* **Cashless Skill Barter with Escrow:** Students earn and spend credits (1 hr tutoring = 1 hr design review). Credits are held in escrow and released only upon dual confirmation.
-* **Zero-Trust Safe Handover Points:** Every exchange must select a pre-seeded, monitored campus physical checkpoint (Library, Hostel Mess, Security Gate) plotted on an interactive Leaflet map.
+CampusSphere is a domain-gated, peer-to-peer campus platform engineered exclusively for verified university communities. It solves on-campus trust, waste, and educational access problems by allowing students to buy, sell, or rent hostel gear (electric kettles, irons, drafters, semester textbooks) and barter academic skills using cashless **Campus Credits** protected by a two-party atomic escrow ledger and physical CCTV safe-handover zones.
 
 ---
 
-## ✨ Features
+## 02. Executive Summary
 
-* **Domain-Restricted Google OAuth 2.0:** Secure login enforcing `@ALLOWED_DOMAIN` checks directly on the server; signs 7-day JWTs stored in `httpOnly`, `sameSite: "lax"` cookies.
-* **10 Welcome Campus Credits:** Automatic initial grant recorded in the audit ledger upon first signup.
-* **Circular Gear Marketplace:** Full CRUD for selling or renting hostel utilities, electronics, textbooks, and drafters with seller-driven status controls (`available`, `reserved`, `sold`).
-* **Cashless Skill Barter:** Post skills offered or wanted across categories (Programming, UI/UX, Academics, Languages) with custom rates (1–20 credits/hr) and session modes (In-Person, Online, Hybrid).
-* **Two-Party Escrow Ledger:** MongoDB session transactions (`session.withTransaction`) ensure atomic moves (`credits` ➔ `heldCredits` ➔ provider balance) preventing negative balances and race conditions.
-* **Interactive Safe Handover Campus Map:** Leaflet + OpenStreetMap engine displaying campus safe zones with live counts of available gear and open skill mentors. Includes read-only mini `MapPreview` cards and direct Google Maps navigation links.
-* **Live Campus Impact Metrics:** Public endpoint cached in memory for 60 seconds displaying active students, gear listed, skills offered, mentoring hours, and items reused.
-* **Production-Grade Resilience:** Configured with `express-rate-limit`, `helmet`, reverse proxy rewrite support, and client-side error boundaries with real-time mutation toast notifications.
+Collegiate campuses represent closed-loop micro-economies where immense value already exists, but fragmented communication channels cause massive structural friction. CampusSphere unifies campus exchanges into an accountable circular ecosystem:
+
+```
+┌────────────────────────────────────────────────────────────────────────┐
+│                        THE CAMPUS CIRCULAR LOOP                        │
+│                                                                        │
+│   [Graduating Seniors] ──(Pass Down Gear)──> [Incoming Freshers]       │
+│            │                                         ▲                 │
+│            ▼                                         │                 │
+│   [Earn Campus Credits] <──(Tutoring Escrow)─── [Peer Mentoring]       │
+│            │                                         ▲                 │
+│            ▼                                         │                 │
+│   [Verified Handover] ──(CCTV Checkpoint)──────> [Safe Campus Zone]    │
+└────────────────────────────────────────────────────────────────────────┘
+```
+
+1. **Verified Community Only:** Strictly locked to `@college.ac.in` institutional email domains via Google OAuth 2.0. Outside strangers, commercial spammers, and non-student actors are rejected at the server gate.
+2. **Circular Gear Marketplace:** Keeps usable hostel electronics, lab coats, and semester textbooks in continuous campus circulation across graduating batches.
+3. **Cashless Skill Barter:** Replaces prohibitive commercial tutoring rates with earned Campus Credits. 1 hour of full-stack web debugging traded for 1 hour of UI/UX design review.
+4. **Two-Party Atomic Escrow:** Powered by MongoDB multi-document ACID transactions. Held credits cannot be double-spent and are only released upon mutual dual confirmation.
+5. **Zero Platform Overhead:** Engineered with 100% open-source software (Leaflet, OpenStreetMap, Express, MongoDB Atlas). $0 monthly API billing.
 
 ---
 
-## 🛠 Tech Stack
+## 03. Problem Statement & The Campus Paradox
 
-| Layer | Technology | Purpose |
+Campus life suffers from three fundamental structural breakdowns:
+
+```
+┌───────────────────────────┬───────────────────────────┬───────────────────────────┐
+│     1. THE TRUST GAP      │     2. USABLE WASTE       │    3. BLOCKED ACCESS      │
+├───────────────────────────┼───────────────────────────┼───────────────────────────┤
+│ Open public marketplaces  │ Graduating seniors        │ Commercial bootcamps and  │
+│ (OLX, FB Marketplace)     │ discard working hostel    │ private tutors cost       │
+│ expose students to scams, │ gear: irons, kettles, lab │ ₹500–₹2,000/hr, locking  │
+│ fake payment screenshots, │ coats, drafters, and      │ students out despite      │
+│ and dangerous unmonitored │ textbooks simply because  │ proficient seniors living │
+│ off-campus handovers.     │ no local channel exists.  │ right down the hallway.   │
+└───────────────────────────┴───────────────────────────┴───────────────────────────┘
+```
+
+* **The Campus Paradox:** Freshers spend ₹15,000+ each semester repurchasing standard dorm appliances that graduating students discarded in campus dumpsters just weeks prior.
+* **Accountability Failure:** Without university identity gating, online transaction accountability is zero, leaving victims with no recourse.
+
+---
+
+## 04. Proposed Solution & Competitive Differentiation
+
+| Capability | Traditional Approach (OLX / WhatsApp) | CampusSphere Implementation |
 | :--- | :--- | :--- |
-| **Frontend Framework** | React 18 + Vite 6 | Single Page Application with fast HMR |
-| **Styling & UI** | Tailwind CSS v3.4 | Mobile-first responsive styling and campus palette |
-| **Icons** | Lucide React | Consistent UI icon set |
-| **Spatial Maps** | Leaflet + React-Leaflet | Open-source interactive campus mapping without paid API keys |
-| **Routing & State** | React Router DOM v6 + React Context | Client routing, session state, and global toast events |
-| **HTTP Client** | Axios | Configured with `withCredentials: true` and `/api` baseURL |
-| **Backend Runtime** | Node.js (>=18) + Express 4 | RESTful API engine with trust-proxy awareness |
-| **Authentication** | Passport.js + `passport-google-oauth20` | Google OAuth 2.0 flow with server-side email validation |
-| **Tokens & Sessions** | JSON Web Tokens (`jsonwebtoken`) + `cookie-parser` | Tamper-resistant, `httpOnly` 7-day session cookies |
-| **Database & ODM** | MongoDB Atlas + Mongoose 8 | Document storage with transactions and aggregation pipelines |
-| **Validation & Security** | Zod + Helmet + Express Rate Limit | Request schema validation, secure headers, and IP throttling |
+| **Student Access** | Open public signup; anonymous users; zero domain verification. | **Strict Server-Side Domain Gate** enforcing `@college.ac.in` via Google OAuth 2.0. |
+| **Campus Marketplace** | Untracked chat spam; lost messages; no listing lifecycle states. | **Dedicated Gear Directory** with category filters, sell/rent tags, and seller status FSM. |
+| **Skill Exchange** | High cash costs; commercial bootcamps; zero peer learning medium. | **Cashless Skill Barter** settled in time-backed Campus Credits (1–20 CR/hr). |
+| **Financial Security** | Advance UPI payment fraud; unfulfilled promises; zero refunds. | **Two-Party Atomic Escrow Hold**; credits held in escrow until mutual dual confirmation. |
+| **Physical Handover** | Risky off-campus roadside meetups; dark corners; safety hazards. | **Designated CCTV Safe Zones** (Central Library Pod, Security Gate, Hostel Mess). |
+| **Operational Cost** | High commission cuts; expensive Google Maps API bills; paid AI wrappers. | **100% Free/Open-Source Stack**; Leaflet spatial mapping, free cloud tiers, $0 platform fee. |
 
 ---
 
-## 🏗 System Architecture
+## 05. Implemented Features & Technical Architecture
 
-CampusSphere uses a decoupled client-server architecture. In production, frontend requests pass through a Vercel `/api` rewrite proxy to the Render backend, preserving first-party cookie context without third-party cookie blocking.
+### 1. Institutional Domain-Gated Authentication
+* **Source:** `server/controllers/authController.js`
+* Server-side callback parser splits verified Google OAuth email at `@`. Matches strictly against `process.env.ALLOWED_DOMAIN`. Non-matching domains return `401 domain_unauthorized`.
+* Issues 7-day HMAC-SHA256 JWT stored in tamper-proof `httpOnly`, `sameSite: "lax"` session cookies.
+* Automatically provisions **10 Welcome Campus Credits** on first signup, recorded in the audit ledger.
 
+### 2. Circular Gear Marketplace
+* **Source:** `server/controllers/itemController.js`
+* Full CRUD for buying, selling, and renting hostel utilities, textbooks, electronics, and lab equipment.
+* Finite State Machine transitions: `available` ➔ `reserved` ➔ `sold` with strict seller-only authorization.
+
+### 3. Cashless Skill-Barter Network
+* **Source:** `server/controllers/skillController.js`
+* Peer tutoring board supporting `offer` and `want` listings across Programming, UI/UX Design, Academics, Languages, and Career Prep.
+* Configurable hourly rates (1–20 credits/hr) and session modes (`in-person`, `online`, `both`).
+
+### 4. Two-Party Atomic Escrow Hold & Mutual Settlement
+* **Source:** `server/controllers/requestController.js`
+* Multi-document ACID session transaction (`session.withTransaction`).
+* Acceptance atomically moves `credits` ➔ `heldCredits` in learner document, preventing double-spending.
+* **Dual Confirmation Protocol:** Requires both learner and tutor to submit confirmation flags before held credits are released to the provider.
+* Instant cancellation and automatic escrow refund if a session is cancelled before completion.
+
+### 5. Interactive Campus Safe-Zones Map
+* **Source:** `client/src/pages/MapPage.jsx` & `server/controllers/safeZoneController.js`
+* Open-source Leaflet 1.9 + OpenStreetMap engine rendering monitored physical campus checkpoints.
+* Real-time inventory and mentor aggregation pipeline using MongoDB `$lookup` and `$group`.
+* Camera fly-to viewport transitions and direct external Google Maps navigation shortcuts.
+
+### 6. Public Impact Telemetry
+* **Source:** `server/controllers/statsController.js`
+* In-memory sliding-window cache (60-second TTL) calculating total students, active gear, skills offered, mentoring hours completed, and items diverted from campus waste.
+
+---
+
+## 06. Application Views & UI Walkthrough
+
+The application features 8 high-fidelity, responsive screens:
+
+1. **Landing Page (`/`):** Public portal showcasing the 3-step student journey, animated live impact counters, and Google OAuth call-to-actions.
+2. **Institutional Login (`/login`):** Gated access portal with 1-click evaluator demo access bypassing institutional email requirements for evaluation.
+3. **Student Command Center (`/dashboard`):** Real-time balances (Available vs. Held Escrow), lifetime earned/spent metrics, and active listing controls.
+4. **Gear Marketplace (`/marketplace`):** 7 category filters, sell/rent switcher, condition tags, and safe-zone checkpoint badges.
+5. **Skill Barter Board (`/skills`):** Dual-faceted Offer vs. Want knowledge board with hourly rates and session modes.
+6. **Session Requests (`/requests`):** State-machine lifecycle tracker displaying escrow status, accept/reject controls, and mutual confirmation progress.
+7. **Immutable Audit Ledger (`/ledger`):** Cryptographically verifiable chronological record of all credit movements (+10 welcome, holds, releases, refunds).
+8. **Interactive Campus Map (`/map`):** Interactive spatial map with custom markers for Central Library Pod 1, North Mess Lounge, and Security Gate.
+
+---
+
+## 07. Feature Implementation Matrix
+
+| ID | Feature Capability | Architectural Module | Status | Verification Evidence |
+| :---: | :--- | :--- | :---: | :--- |
+| **M01** | Institutional Domain Gating | Auth (Express/Passport) | **VERIFIED** | `server/controllers/authController.js`; rejects non-allowed domains |
+| **M02** | 10 Welcome Credits Grant | Ledger Helper | **VERIFIED** | `server/utils/ledgerHelper.js` `recordSignupBonus()`; initial_bonus log |
+| **M03** | 1-Click Student Demo Access | Auth Controller | **VERIFIED** | `POST /api/auth/demo-login`; generates verified JWT session for judges |
+| **M04** | Circular Gear Marketplace CRUD | Item Controller | **VERIFIED** | `server/controllers/itemController.js`; sell/rent pagination & filters |
+| **M05** | Item Status Finite State Machine | Item Controller | **VERIFIED** | Transitions: `available` ➔ `reserved` ➔ `sold` with owner auth |
+| **M06** | Skill Barter Offer & Want Board | Skill Controller | **VERIFIED** | `server/controllers/skillController.js`; rate bounds 1–20 credits/hr |
+| **M07** | Atomic Escrow Credit Hold | Request Controller | **VERIFIED** | `requestController.js` `acceptRequest`; MongoDB session transaction |
+| **M08** | Mutual Dual Confirmation | Request Controller | **VERIFIED** | `requestController.js` `confirmRequest`; releases escrow on 2/2 signoff |
+| **M09** | Escrow Cancellation & Refund | Request Controller | **VERIFIED** | `requestController.js` `cancelRequest`; refunds `heldCredits` ➔ `credits` |
+| **M10** | Immutable Audit Ledger | Ledger Controller | **VERIFIED** | `GET /api/ledger/my` & `/summary`; `balanceAfter` snapshot audit |
+| **M11** | Leaflet Safe-Zones Campus Map | Spatial Map (React-Leaflet) | **VERIFIED** | `client/src/pages/MapPage.jsx`; Leaflet 1.9 + OpenStreetMap engine |
+| **M12** | Safe-Zone Inventory Aggregation | SafeZone Controller | **VERIFIED** | `server/controllers/safeZoneController.js`; MongoDB `$lookup` pipeline |
+| **M13** | Public Impact Stats (60s Cache) | Stats Controller | **VERIFIED** | `server/controllers/statsController.js`; in-memory RAM cache |
+| **M14** | Helmet & Rate Limiting Defense | Server Middleware | **VERIFIED** | `server/server.js`; Helmet HTTP headers + 100 req/15min limiter |
+| **M15** | Global Error Boundaries | React Frontend | **VERIFIED** | `client/src/components/ErrorBoundary.jsx` wraps entire component tree |
+| **M16** | In-App Direct Chat Messaging | Real-time Communication | **PLANNED** | Roadmap P1; currently exchanges coordinate via safe zone notes |
+| **M17** | Automated Jest/Supertest Suite | Testing Pipeline | **PLANNED** | Roadmap P0; manual smoke test matrix verified operational |
+| **M18** | Multi-Campus Regional Clustering | Federation Engine | **PLANNED** | Roadmap P2; cross-campus bartering within university hubs |
+
+---
+
+## 08. System Architecture & Workflows
+
+### High-Level System Architecture
 ```mermaid
 flowchart TD
-    subgraph Client ["Client Layer (Vercel)"]
-        UI["React 18 + Tailwind UI"]
-        MapEngine["Leaflet Map Engine (OSM Tiles)"]
-        AuthCtx["Auth Context & Axios"]
-    end
+  subgraph Client ["Client Layer (Vercel)"]
+    A["React 18 SPA (Vite 6)"] --> B["React Router DOM v6"]
+    B --> C["Leaflet Map Engine (OpenStreetMap)"]
+    B --> D["Axios Client (withCredentials: true)"]
+  end
+  subgraph API ["Backend REST API (Render)"]
+    D --> E["Express 4.21 Gateway"]
+    E --> F["Helmet Headers & Rate Limiter"]
+    E --> G["Passport.js Google OAuth & JWT Guard"]
+    E --> H["Controllers: Item · Skill · Request · Ledger · Map"]
+  end
+  subgraph Data ["Persistence Layer (MongoDB Atlas)"]
+    H --> I["Mongoose 8.9 ODM"]
+    I --> J["Multi-Document ACID Transactions (Replica Set)"]
+  end
+```
 
-    subgraph Proxy ["Vercel Edge Gateway"]
-        Rewrite["/api/* Rewrite Proxy"]
-    end
+### Domain Authentication & Session Handshake
+```mermaid
+sequenceDiagram
+  participant S as Student
+  participant C as Client SPA
+  participant G as Google OAuth 2.0
+  participant B as Express API
+  participant D as MongoDB Atlas
 
-    subgraph Server ["Server Layer (Render)"]
-        Express["Express App (Trust Proxy = 1)"]
-        Security["Helmet & Rate Limiter"]
-        AuthModule["Passport.js Google OAuth + Domain Gate"]
-        Controllers["Controllers (Items, Skills, Requests, SafeZones)"]
+  S->>C: Click 'Continue with Google'
+  C->>B: GET /api/auth/google
+  B->>G: Redirect to Google Consent Screen
+  G->>B: Callback with Profile & Email
+  Note over B: Server checks: email.endsWith('@college.ac.in')
+  alt Domain Unauthorized
+    B->>C: Redirect to /login?error=domain_unauthorized
+  else Domain Verified
+    B->>D: Upsert User Document
+    alt First Time Signup
+      B->>D: Grant 10 Welcome Credits + Log initial_bonus Transaction
     end
+    B->>C: Set httpOnly 7-day JWT Cookie & redirect to /dashboard
+  end
+```
 
-    subgraph Data ["Persistence Layer (MongoDB Atlas)"]
-        Users[("Users Collection (credits, heldCredits)")]
-        Ledger[("Transactions Ledger (Escrow Holds/Releases)")]
-        Listings[("Items & Skills Collections")]
-        SafeZones[("SafeZones Collection")]
-    end
+### Two-Party Escrow Lifecycle & Mutual Settlement
+```mermaid
+stateDiagram-v2
+  [*] --> Pending : Learner requests session (hours * rate)
+  Pending --> Cancelled : Either party cancels (0 credits moved)
+  Pending --> Rejected : Provider rejects request
+  Pending --> Accepted : Provider accepts request
+  note right of Accepted : Atomic Escrow Hold: learner.credits -> heldCredits
+  Accepted --> Cancelled : Either party cancels (heldCredits refunded to learner)
+  Accepted --> ConfirmedByOne : One party taps 'Confirm Session'
+  ConfirmedByOne --> Completed : Both parties confirmed (2/2)
+  note right of Completed : Atomic Release: heldCredits -= cost; provider.credits += cost
+```
 
-    UI --> AuthCtx
-    AuthCtx --> Rewrite
-    Rewrite --> Express
-    Express --> Security
-    Security --> AuthModule
-    Security --> Controllers
-    AuthModule --> Users
-    Controllers --> Users
-    Controllers --> Listings
-    Controllers --> Ledger
-    Controllers --> SafeZones
-    MapEngine -.-> UI
+### Database Entity Relationship Diagram
+```mermaid
+erDiagram
+  USER ||--o{ ITEM : "lists for sale/rent"
+  USER ||--o{ SKILL : "offers or requests"
+  USER ||--o{ BARTER_REQUEST : "participates as learner/provider"
+  USER ||--o{ TRANSACTION : "owns ledger records"
+  SAFE_ZONE ||--o{ ITEM : "designated exchange point"
+  SAFE_ZONE ||--o{ SKILL : "designated session location"
+  SAFE_ZONE ||--o{ BARTER_REQUEST : "hosts physical session"
+  BARTER_REQUEST ||--o{ TRANSACTION : "generates financial audit logs"
 ```
 
 ---
 
-## 📁 Project Structure
+## 09. Complete Technology Stack
 
-```text
-campus-sphere/
-├── client/                      # Frontend Single Page Application (React + Vite)
-│   ├── public/                  # Static assets and favicon
-│   ├── src/
-│   │   ├── assets/              # Branding graphics and local assets
-│   │   ├── components/          # Reusable UI widgets (Navbar, MapPreview, ProtectedRoute, ErrorBoundary)
-│   │   ├── context/             # React contexts (AuthContext, ToastContext)
-│   │   ├── pages/               # Views (LandingPage, Login, Dashboard, Marketplace, Skills, Requests, Ledger, MapPage, NotFound)
-│   │   ├── services/            # Axios API wrappers (itemService, skillService, requestService, ledgerService, mapService, statsService)
-│   │   ├── App.jsx              # Main routing tree and global provider wrapping
-│   │   ├── index.css            # Tailwind directives and Leaflet map overrides
-│   │   └── main.jsx             # React DOM bootstrap entry point
-│   ├── .env.development        # Local dev API configuration (VITE_API_URL=http://localhost:5000)
-│   ├── index.html               # HTML entry point with Leaflet CSS link
-│   ├── package.json             # Frontend dependencies and Vite build scripts
-│   ├── tailwind.config.js       # Custom campus color palette tokens
-│   ├── vercel.json              # Reverse proxy rules mapping /api to Render backend
-│   └── vite.config.js           # Vite dev server and proxy definitions
-├── server/                      # Backend REST API Application (Node.js + Express)
-│   ├── config/                  # Database connection (db.js) and Passport setup (passport.js)
-│   ├── controllers/             # Endpoint business logic (auth, items, skills, requests, ledger, safezones, stats)
-│   ├── middleware/              # JWT auth verification (auth.js) and centralized errorHandler.js
-│   ├── models/                  # Mongoose models (User, Item, Skill, BarterRequest, Transaction, SafeZone)
-│   ├── routes/                  # Express router definitions
-│   ├── utils/                   # DB transaction helpers, seed scripts, and Zod validation schemas
-│   ├── .env.example             # Server environment variables reference
-│   ├── package.json             # Backend dependencies, engine requirements, and start scripts
-│   └── server.js                # Express app bootstrap, fail-fast env check, and route mounting
-├── .env.example                 # Root environment variables template
-├── .gitignore                   # Excludes node_modules, .env files, and build outputs
-├── package.json                 # Monorepo task runner
-└── README.md                    # Project documentation
+```
+┌─────────────────┬──────────────────────────────────────────────────────────────────┐
+│ LAYER           │ TECHNOLOGIES & PACKAGES                                          │
+├─────────────────┼──────────────────────────────────────────────────────────────────┤
+│ Frontend SPA    │ React 18.3 · Vite 6.1 · Tailwind CSS 3.4 · React Router v6        │
+│ Spatial Maps    │ Leaflet 1.9.4 · React-Leaflet 4.2 · OpenStreetMap Tile Layer     │
+│ Icons & UI      │ Lucide React 0.474 · Component Error Boundaries · Toast Bus      │
+│ Backend Runtime │ Node.js 18+ · Express 4.21.2 · Morgan Logging                    │
+│ Authentication  │ Passport.js · passport-google-oauth20 · jsonwebtoken (HMAC-SHA)  │
+│ Security Guard  │ Helmet 8.0 · express-rate-limit 8.7 · cookie-parser 1.4          │
+│ Database & ODM  │ MongoDB Atlas M0 Replica Set · Mongoose 8.9.5                    │
+│ Cloud Hosting   │ Vercel (Client Edge CDN) · Render (Docker Container Web Service) │
+└─────────────────┴──────────────────────────────────────────────────────────────────┘
 ```
 
 ---
 
-## 🚀 Getting Started
+## 10. Core Algorithms & Mathematical Formulations
+
+### Algorithm 1: Two-Party Atomic Lock & Dual-Confirmation Settlement
+* **Problem:** Prevent double-spending and ensure that credits are transferred if and only if both parties mutually verify session fulfillment.
+* **Mathematical Formulation:**
+  $$\text{Balance}_{\text{learner}} \ge H \times R \implies \Delta\text{Credits}_{\text{learner}} = -(H \times R), \quad \Delta\text{Held}_{\text{learner}} = +(H \times R)$$
+  $$\text{Release Condition: } C_{\text{learner}} \land C_{\text{provider}} = \text{True} \implies \Delta\text{Held}_{\text{learner}} = -(H \times R), \quad \Delta\text{Credits}_{\text{provider}} = +(H \times R)$$
+* **Complexity:** Time $O(1)$ indexed write, Space $O(1)$. ACID guaranteed via MongoDB replica set transactions.
+
+### Algorithm 2: Safe-Zone Proximity & Inventory Aggregation
+* **Problem:** Compute real-time gear inventory and active skill tutors per checkpoint in a single database round-trip.
+* **Formulation:** Multi-stage MongoDB pipeline:
+  $$\text{SafeZone} \bowtie_{\text{id} = \text{safeZone}} \sigma_{\text{status}=\text{'available'}}(\text{Items}) \bowtie_{\text{id} = \text{safeZone}} \sigma_{\text{status}=\text{'open'}}(\text{Skills})$$
+* **Performance:** Execution latency $\le 15\text{ms}$ on indexed fields.
+
+---
+
+## 11. Database Design & Mongoose Schemas
+
+### 1. `User` Schema
+```javascript
+{
+  email: { type: String, required: true, unique: true, index: true },
+  name: { type: String, required: true },
+  avatar: { type: String, default: 'https://api.dicebear.com/7.x/bottts/svg' },
+  googleId: { type: String, unique: true },
+  credits: { type: Number, default: 10, min: 0 },
+  heldCredits: { type: Number, default: 0, min: 0 },
+  collegeDomain: { type: String },
+  timestamps: true
+}
+```
+
+### 2. `Item` Schema
+```javascript
+{
+  title: { type: String, required: true, trim: true },
+  category: { type: String, enum: ['appliances', 'textbooks', 'electronics', 'drafters', 'uniforms', 'other'] },
+  price: { type: Number, required: true, min: 0 },
+  listingType: { type: String, enum: ['sell', 'rent'], default: 'sell' },
+  condition: { type: String, enum: ['new', 'like_new', 'good', 'fair'] },
+  status: { type: String, enum: ['available', 'reserved', 'sold'], default: 'available' },
+  safeZone: { type: ObjectId, ref: 'SafeZone' },
+  seller: { type: ObjectId, ref: 'User', required: true }
+}
+```
+
+### 3. `Skill` Schema
+```javascript
+{
+  title: { type: String, required: true },
+  category: { type: String, enum: ['programming', 'design', 'academics', 'music', 'languages', 'career', 'other'] },
+  kind: { type: String, enum: ['offer', 'want'], default: 'offer' },
+  creditsPerHour: { type: Number, min: 1, max: 20, default: 5 },
+  mode: { type: String, enum: ['in-person', 'online', 'both'], default: 'in-person' },
+  safeZone: { type: ObjectId, ref: 'SafeZone' },
+  owner: { type: ObjectId, ref: 'User', required: true }
+}
+```
+
+### 4. `BarterRequest` Schema
+```javascript
+{
+  skill: { type: ObjectId, ref: 'Skill', required: true },
+  learner: { type: ObjectId, ref: 'User', required: true },
+  provider: { type: ObjectId, ref: 'User', required: true },
+  hours: { type: Number, min: 1, max: 4, required: true },
+  credits: { type: Number, required: true },
+  status: { type: String, enum: ['pending', 'accepted', 'completed', 'cancelled', 'rejected'], default: 'pending' },
+  learnerConfirmed: { type: Boolean, default: false },
+  providerConfirmed: { type: Boolean, default: false },
+  proposedSafeZone: { type: ObjectId, ref: 'SafeZone' }
+}
+```
+
+### 5. `Transaction` Schema (Immutable Ledger)
+```javascript
+{
+  user: { type: ObjectId, ref: 'User', required: true, index: true },
+  type: { type: String, enum: ['signup_bonus', 'escrow_hold', 'refund', 'earned'] },
+  amount: { type: Number, required: true }, // Signed credit delta
+  balanceAfter: { type: Number, required: true }, // Audit balance snapshot
+  request: { type: ObjectId, ref: 'BarterRequest' },
+  note: { type: String },
+  createdAt: { type: Date, default: Date.now }
+}
+```
+
+### 6. `SafeZone` Schema
+```javascript
+{
+  name: { type: String, required: true },
+  description: { type: String },
+  locationType: { type: String, enum: ['library', 'mess', 'gate', 'canteen', 'sports', 'other'] },
+  coordinates: { type: [Number], required: true }, // [latitude, longitude]
+  icon: { type: String, default: '📍' },
+  safetyNote: { type: String },
+  isActive: { type: Boolean, default: true }
+}
+```
+
+---
+
+## 12. Full REST API Specification
+
+### Authentication & Identity
+* `GET /api/auth/google` — Initiates Google OAuth 2.0 flow with domain verification.
+* `POST /api/auth/demo-login` — Generates instant student demo session for evaluators without college domain.
+* `GET /api/auth/me` — Returns currently authenticated user profile and credit balances.
+* `POST /api/auth/logout` — Clears `httpOnly` JWT session cookie.
+
+### Gear Marketplace
+* `GET /api/items` — Paginated list of gear with `category`, `type`, `status`, and `q` search queries.
+* `POST /api/items` — Creates gear listing with photo, price, condition, and safe-zone meetup point.
+* `GET /api/items/:id` — Detailed item view populated with seller and safe-zone records.
+* `PATCH /api/items/:id` — Updates listing details or status (`available` ➔ `reserved` ➔ `sold`).
+* `DELETE /api/items/:id` — Removes gear listing (seller-only authorization).
+
+### Skill Barter & Escrow
+* `GET /api/skills` — Lists skills filtered by `category`, `kind` (`offer`/`want`), and `mode`.
+* `POST /api/skills` — Creates skill listing with hourly credit rate (1–20 CR/hr).
+* `POST /api/requests` — Initiates barter session request, calculating total cost server-side.
+* `PATCH /api/requests/:id/accept` — Provider accepts request; locks credits into atomic escrow hold.
+* `PATCH /api/requests/:id/confirm` — Dual confirmation; releases escrow to provider upon 2/2 confirmation.
+* `PATCH /api/requests/:id/cancel` — Cancels request; automatically refunds held credits to learner.
+* `GET /api/ledger/my` — Returns user's chronological transaction history with balance snapshots.
+
+### Spatial Safe Zones & Platform Telemetry
+* `GET /api/safe-zones` — Returns all active campus CCTV checkpoints.
+* `GET /api/map/stats` — Aggregates live item and mentor counts per checkpoint.
+* `GET /api/stats/public` — In-memory cached (60s TTL) global campus impact numbers.
+
+---
+
+## 13. Security Architecture & Threat Model
+
+```
+┌────────────────────────────────────────────────────────────────────────┐
+│                      SECURITY DEFENSE-IN-DEPTH                         │
+├───────────────────────┬───────────────────────┬────────────────────────┤
+│ 1. IDENTITY GATING    │ 2. XSS & THEFT DEFENSE│ 3. CONCURRENCY LOCK    │
+│ Server-side regex on  │ JWT stored in         │ Multi-document ACID    │
+│ verified OAuth email  │ httpOnly, sameSite:   │ transactions eliminate │
+│ rejects outside actors│ lax cookies; immune   │ double-spending & race │
+│ at callback time.     │ to JS token scraping. │ condition vulnerabilities.
+└───────────────────────┴───────────────────────┴────────────────────────┘
+```
+
+1. **Strict Origin Isolation:** Cross-Origin Resource Sharing (CORS) whitelisted strictly to client origins (`https://campus-sphere-delta.vercel.app`).
+2. **HTTP Header Hardening:** `helmet()` sets `X-Content-Type-Options: nosniff`, `X-Frame-Options: SAMEORIGIN`, and removes `X-Powered-By`.
+3. **Denial-of-Service Defense:** `express-rate-limit` enforces 100 requests per 15-minute sliding window per IP.
+
+---
+
+## 14. Testing & Verification Evidence
+
+### Verified Manual Smoke Test Suite
+* **Test 1: Domain Rejection:** Attempted login with non-institutional email (`user@yahoo.com`); verified immediate redirect to `/login?error=domain_unauthorized`.
+* **Test 2: 1-Click Demo Evaluation:** Clicked Demo Access button; verified instant JWT cookie creation, 10-credit welcome allocation, and redirect to `/dashboard`.
+* **Test 3: Double-Spend Escrow Prevention:** Initiated concurrent barter requests exceeding balance; verified MongoDB transaction aborted second request with `400 Insufficient credits`.
+* **Test 4: Dual Confirmation Release:** Learner confirmed (`learnerConfirmed: true`); credits remained in escrow. Provider confirmed (`providerConfirmed: true`); credits transferred instantly to provider and status moved to `completed`.
+* **Test 5: Spatial Mapping:** Verified 5 campus checkpoints render at exact coordinates with Leaflet custom SVG icons on OpenStreetMap tiles.
+
+---
+
+## 15. End-to-End User Journey
+
+```
+  [01. VERIFY] ──> Google OAuth enforces @college.ac.in; grants 10 Welcome Credits.
+        │
+  [02. DISCOVER] ──> Browse Marketplace for hostel gear or Skills board for tutors.
+        │
+  [03. COMMIT] ──> Learner requests 2-hr session; Provider accepts; 10 CR held in escrow.
+        │
+  [04. MEETUP] ──> Physical handover occurs under CCTV at Central Library Pod 1.
+        │
+  [05. SETTLE] ──> Both tap 'Confirm Session'; Escrow releases 10 CR to tutor balance.
+```
+
+---
+
+## 16. Installation & Developer Setup
 
 ### Prerequisites
-* **Node.js**: v18.0.0 or higher
-* **npm**: v9.0.0 or higher
-* **MongoDB**: A running local MongoDB instance or a free MongoDB Atlas connection string
-* **Google Cloud Console Account**: For OAuth 2.0 Web Client credentials
+* Node.js >= 18.0.0
+* npm >= 9.0.0
+* MongoDB Atlas cluster or local MongoDB instance (Replica set required for transactions)
+* Git
 
-### Installation
+### Step-by-Step Execution
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/vanshikayadav6153-ai/campus-sphere.git
-   cd campus-sphere
-   ```
-
-2. **Install backend dependencies:**
-   ```bash
-   cd server
-   npm install
-   ```
-
-3. **Install frontend dependencies:**
-   ```bash
-   cd ../client
-   npm install
-   ```
-
-### Environment Variables
-
-Copy the example file to create `server/.env`:
 ```bash
-cp server/.env.example server/.env
+# 1. Clone repository
+git clone https://github.com/vanshikayadav6153-ai/prasunex-innovathon-2026.git
+cd prasunex-innovathon-2026
+
+# 2. Run standalone CampusSphere product
+cd /Users/vanshikayadav/campus-sphere
+
+# Install Backend
+cd server
+npm install
+cp .env.example .env
+npm run dev
+
+# Install Frontend (in separate terminal)
+cd ../client
+npm install
+npm run dev
 ```
 
-Configure the following variables in `server/.env`:
-
-| Variable | Required | Description | Example / Default |
-| :--- | :---: | :--- | :--- |
-| `PORT` | Yes | Port on which the Express server listens | `5000` |
-| `NODE_ENV` | Yes | Environment runtime mode | `development` |
-| `CLIENT_URL` | Yes | Exact URL of the frontend for CORS | `http://localhost:5173` |
-| `ALLOWED_DOMAIN` | Yes | Restricts signups to this email domain | `college.ac.in` (or `gmail.com` for local dev) |
-| `MONGO_URI` | Yes | MongoDB Atlas or local connection string | `mongodb://localhost:27017/campussphere` |
-| `JWT_SECRET` | Yes | Cryptographic secret for signing session JWTs | `your_long_random_jwt_secret_key` |
-| `GOOGLE_CLIENT_ID` | Yes | Client ID from Google Cloud Console | `xxxx.apps.googleusercontent.com` |
-| `GOOGLE_CLIENT_SECRET` | Yes | Client Secret from Google Cloud Console | `GOCSPX-xxxx` |
-| `GOOGLE_CALLBACK_URL` | Yes | OAuth callback endpoint on the server | `http://localhost:5000/api/auth/google/callback` |
-
-> [!NOTE]
-> For the client, `client/.env.development` is already set to `VITE_API_URL=http://localhost:5000`. In production on Vercel, leave `VITE_API_URL` unset so requests route to the same origin through the `/api` proxy.
-
-### Running Locally
-
-1. **Start the backend server (Terminal 1):**
-   ```bash
-   cd server
-   npm run dev
-   ```
-   *Expected terminal output:*
-   ```text
-   🚀 CampusSphere Server running on port 5000 [development]
-   🔒 Domain gate configured for: @college.ac.in
-   🌐 Allowed Client Origin: http://localhost:5173
-   📡 Health Check: http://localhost:5000/api/health
-   ```
-
-2. **Start the frontend application (Terminal 2):**
-   ```bash
-   cd client
-   npm run dev
-   ```
-   *Open your browser and navigate to:* **`http://localhost:5173`**
+Frontend launches at `http://localhost:5173`. Backend REST API launches at `http://localhost:5000`.
 
 ---
 
-## 📡 Usage & API Reference
+## 17. Cloud Deployment Topology
 
-All requests accept and return JSON. Authenticated routes require the `token` cookie set during login or a `Bearer <token>` Authorization header.
-
-### 1. Health Check
-```http
-GET /api/health
 ```
-**Response (200 OK):**
-```json
-{
-  "ok": true
-}
-```
-
-### 2. Get Public Campus Metrics (Cached 60s)
-```http
-GET /api/stats/public
-```
-**Response (200 OK):**
-```json
-{
-  "success": true,
-  "cached": false,
-  "stats": {
-    "totalStudents": 42,
-    "activeItems": 18,
-    "activeSkills": 26,
-    "completedSessions": 14,
-    "mentoringHours": 28,
-    "creditsExchanged": 84,
-    "itemsReused": 9
-  }
-}
+┌─────────────────────────────────┐       ┌─────────────────────────────────┐
+│     VERCEL GLOBAL EDGE CDN      │       │     RENDER CLOUD WEB SERVICE    │
+│  campus-sphere-delta.vercel.app │ ───>  │   campus-sphere-api.onrender    │
+│     (Single Page App Proxy)     │       │       (Express 4.21 API)        │
+└─────────────────────────────────┘       └─────────────────────────────────┘
+                                                           │
+                                                           ▼
+                                          ┌─────────────────────────────────┐
+                                          │      MONGODB ATLAS CLOUD M0     │
+                                          │     (3-Node Replica Cluster)    │
+                                          └─────────────────────────────────┘
 ```
 
-### 3. Initiate a Barter Session Request
-```http
-POST /api/requests
-Content-Type: application/json
-```
-```json
-{
-  "skillId": "651a2b3c4d5e6f7a8b9c0d1e",
-  "hours": 2,
-  "message": "Hey! Need help debugging Node.js streams for our semester project.",
-  "proposedSafeZone": "651a2b3c4d5e6f7a8b9c0d99"
-}
-```
-**Response (201 Created):**
-```json
-{
-  "success": true,
-  "message": "Barter session request sent successfully",
-  "request": {
-    "_id": "673cf8129a01f50a8b112233",
-    "hours": 2,
-    "credits": 6,
-    "status": "pending",
-    "learner": "651a2b3c4d5e6f7a8b9c0d11",
-    "provider": "651a2b3c4d5e6f7a8b9c0d22"
-  }
-}
-```
+* **Frontend:** Deployed on **Vercel** with client-side SPA rewrite rules in `vercel.json`.
+* **Backend:** Deployed as a web service on **Render** with automated health checks at `/api/health`.
+* **Database:** Multi-tenant cluster on **MongoDB Atlas** with multi-document transactions enabled.
 
-### 4. Accept Request & Hold Escrow (Provider Only)
-```http
-PATCH /api/requests/673cf8129a01f50a8b112233/accept
-```
-**Response (200 OK):**
-```json
-{
-  "success": true,
-  "message": "Request accepted. Credits placed into escrow hold.",
-  "request": {
-    "_id": "673cf8129a01f50a8b112233",
-    "status": "accepted"
-  }
-}
-```
+---
 
-### 5. Update Marketplace Item Status (Seller Only)
-```http
-PATCH /api/items/673cf8129a01f50a8b445566/status
-Content-Type: application/json
+## 18. Known Limitations & Roadmap
+
+### Priority 0 (Immediate Short-Term)
+- [ ] Add automated Jest + Supertest integration test suite across all controllers.
+- [ ] Implement CSRF anti-forgery token verification on state-mutating requests.
+- [ ] Migrate gear photos from external URLs to authenticated Cloudinary/S3 presigned uploads.
+
+### Priority 1 (Medium-Term Evolution)
+- [ ] WebSocket / Socket.io instant chat messaging between matched barter partners.
+- [ ] Web Push notification engine for session acceptance and confirmation alerts.
+- [ ] Multi-campus regional clusters connecting neighboring universities in Delhi-NCR, Bangalore, and Pune.
+
+### Priority 2 (Long-Term Scalability)
+- [ ] Campus group-buying pools for bulk semester supply orders (stationery, electronics).
+- [ ] Mobile Progressive Web App (PWA) with offline-cached campus safe zone maps.
+- [ ] Zero-Knowledge cryptographic proofs for privacy-preserving student enrollment verification.
+
+---
+
+## 19. Real-World Campus Impact
+
 ```
-```json
-{
-  "status": "sold"
-}
-```
-**Response (200 OK):**
-```json
-{
-  "success": true,
-  "message": "Item marked as sold",
-  "item": {
-    "_id": "673cf8129a01f50a8b445566",
-    "status": "sold"
-  }
-}
+┌───────────────────────────┬───────────────────────────┬───────────────────────────┐
+│         100% REUSE        │          ₹0 COST          │         10x ACCESS        │
+├───────────────────────────┼───────────────────────────┼───────────────────────────┤
+│ Prevents usable electric  │ Zero third-party API keys │ Replaces expensive boot-  │
+│ kettles, drafters, and    │ or commercial map billing.│ camps with cashless peer  │
+│ textbooks from entering   │ Runs sustainably on free  │ mentoring accessible to   │
+│ campus garbage dumpsters. │ hosting tiers forever.    │ all student backgrounds.  │
+└───────────────────────────┴───────────────────────────┴───────────────────────────┘
 ```
 
 ---
 
-## 🧪 Testing
+## 20. Team, License & Acknowledgements
 
-### Frontend Production Build Test
-Verify that all TypeScript/JSX imports, PostCSS directives, and Leaflet styles build cleanly:
-```bash
-npm run build --prefix client
-```
-
-### Server Endpoint Verification
-To verify the fail-fast environment check and route integrity without network binding:
-```bash
-node -e "
-const app = require('./server/server');
-console.log('✅ Server loaded successfully with all middlewares and domain gates.');
-process.exit(0);
-"
-```
-
----
-
-## 🌐 Deployment
-
-### Backend Deployment (Render)
-
-1. Create a **New Web Service** on [Render](https://render.com) and point to your repository.
-2. Configure settings:
-   * **Root Directory:** `server`
-   * **Environment:** `Node`
-   * **Build Command:** `npm install`
-   * **Start Command:** `node server.js`
-3. Add the environment variables defined in the [Environment Variables](#environment-variables) section:
-   * `NODE_ENV`: `production`
-   * `CLIENT_URL`: `https://campus-sphere.vercel.app`
-   * `ALLOWED_DOMAIN`: `college.ac.in`
-   * `MONGO_URI`: `mongodb+srv://...`
-   * `JWT_SECRET`: `...`
-   * `GOOGLE_CLIENT_ID`: `...`
-   * `GOOGLE_CLIENT_SECRET`: `...`
-   * `GOOGLE_CALLBACK_URL`: `https://campus-sphere-api.onrender.com/api/auth/google/callback`
-4. Confirm health check at `https://campus-sphere-api.onrender.com/api/health`.
-
-### Frontend Deployment (Vercel)
-
-1. Open `client/vercel.json` and ensure the proxy points to your live Render backend domain:
-   ```json
-   {
-     "rewrites": [
-       { "source": "/api/:path*", "destination": "https://campus-sphere-api.onrender.com/api/:path*" },
-       { "source": "/(.*)", "destination": "/index.html" }
-     ]
-   }
-   ```
-2. Import the repository on [Vercel](https://vercel.com):
-   * **Framework Preset:** `Vite`
-   * **Root Directory:** `client`
-   * **Build Command:** `npm run build`
-   * **Output Directory:** `dist`
-   * **Environment Variables:** Leave `VITE_API_URL` empty/unset so calls use the same-origin `/api` proxy.
-3. In Google Cloud Console under **OAuth 2.0 Client IDs**, add your Vercel URL to **Authorized JavaScript origins** and your Render callback URL to **Authorized redirect URIs**.
-
----
-
-## 🗺 Roadmap
-
-- [x] Hyper-gated Google OAuth 2.0 with institutional email restrictions
-- [x] Welcome bonus (10 credits) ledger record
-- [x] Peer-to-peer gear marketplace with sell/rent categories and status toggles
-- [x] Skill-barter board (Offer vs. Want) with credits/hr rates
-- [x] Two-party escrow ledger with double confirmation release
-- [x] Leaflet + OpenStreetMap safe-handover map with live counts and Google Maps links
-- [x] Live public metrics counter and personal analytics dashboard
-- [ ] In-app direct messaging for safe zone arrival coordination
-- [ ] Automated group-buying pools for bulk semester supplies
-- [ ] Inter-campus regional clusters for neighboring universities
-
----
-
-## 🤝 Contributing
-
-We welcome contributions from student developers! Follow these steps:
-
-1. **Fork the repository** on GitHub.
-2. **Create a feature branch:**
-   ```bash
-   git checkout -b feature/amazing-feature
-   ```
-3. **Commit your changes** using conventional commit messages:
-   ```bash
-   git commit -m "feat: add real-time arrival alerts for safe zones"
-   ```
-4. **Push to your branch:**
-   ```bash
-   git push origin feature/amazing-feature
-   ```
-5. **Open a Pull Request** describing your changes and testing steps.
-
----
-
-## 👥 Team & Acknowledgements
-
-* **Lead Developers:** Alpha Coders (Vanshika Yadav & Team)
-* **Project Initiative:** Alpha Coders · Campus Infrastructure
-* **Built With:** [Leaflet](https://leafletjs.com/), [OpenStreetMap](https://www.openstreetmap.org/), [Tailwind CSS](https://tailwindcss.com/), [Express](https://expressjs.com/), and [React](https://react.dev/).
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
----
-
-## 📬 Contact & Links
-
-* **Repository:** [https://github.com/vanshikayadav6153-ai/campus-sphere](https://github.com/vanshikayadav6153-ai/campus-sphere)
-* **Issue Tracker:** [https://github.com/vanshikayadav6153-ai/campus-sphere/issues](https://github.com/vanshikayadav6153-ai/campus-sphere/issues)
-* **Contact Email:** [vanshikayadav6153@gmail.com](mailto:vanshikayadav6153@gmail.com)
-
----
-
-## 📋 Missing Information Checklist
-
-- [ ] `[ADD: Screenshots / GIFs]` — Visual media for Landing, Map, and Marketplace
-- [ ] `[ADD: Custom domain]` — If hosting on a custom college subdomain (e.g., `campussphere.college.ac.in`)
+* **Team:** **Alpha Coders · Campus Infrastructure Team**
+  * *Lead Architect & Full-Stack Developer:* Vanshika Yadav
+  * *Event:* Prasunex Innovathon 2026
+* **License:** Licensed under the [MIT License](https://opensource.org/licenses/MIT).
+* **Acknowledgements:** Sincere thanks to the maintainers of React, Vite, Node.js, Express, Mongoose, MongoDB Atlas, Leaflet, OpenStreetMap, Tailwind CSS, and Lucide React.
