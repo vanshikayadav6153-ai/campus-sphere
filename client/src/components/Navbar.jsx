@@ -13,6 +13,7 @@ import {
   X,
   Plus,
   LayoutDashboard,
+  BookOpen,
 } from 'lucide-react';
 
 const Navbar = () => {
@@ -28,6 +29,7 @@ const Navbar = () => {
     { to: '/requests', label: 'Requests', icon: Repeat, authOnly: true },
     { to: '/ledger', label: 'Ledger', icon: FileText, authOnly: true },
     { to: '/map', label: 'Map', icon: MapPin },
+    { to: '/docs', label: 'Docs', icon: BookOpen },
     { to: '/dashboard', label: 'Dashboard', icon: LayoutDashboard, authOnly: true },
   ];
 

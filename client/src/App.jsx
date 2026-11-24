@@ -8,6 +8,7 @@ import ProtectedRoute from './components/ProtectedRoute';
 // Pages
 import LandingPage from './pages/LandingPage';
 import Login from './pages/Login';
+import Documentation from './pages/Documentation';
 import Dashboard from './pages/Dashboard';
 import Marketplace from './pages/Marketplace';
 import ItemDetail from './pages/ItemDetail';
@@ -37,6 +38,8 @@ function App() {
             {/* Public Landing & Login */}
             <Route path="/" element={<LandingPage />} />
             <Route path="/login" element={<Login />} />
+            <Route path="/docs" element={<Documentation />} />
+            <Route path="/documentation" element={<Documentation />} />
 
             {/* Protected Core Features */}
             <Route
