@@ -2,60 +2,62 @@
 @tailwind components;
 @tailwind utilities;
 
-body {
-  margin: 0;
-  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
-    'Segoe UI', sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  color: #1e293b;
-  background: #f7f8ff;
+@layer base {
+  body {
+    margin: 0;
+    font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color: #0F172A;
+    background-color: #F8FAFC;
+  }
+
+  ::selection {
+    color: #FFFFFF;
+    background-color: #4338CA;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #4338CA;
+    outline-offset: 2px;
+  }
+
+  input,
+  select,
+  textarea {
+    accent-color: #4338CA;
+  }
 }
 
-::selection {
-  color: #fff;
-  background: #4338ca;
-}
+@layer components {
+  .saas-card {
+    @apply bg-white border border-slate-200/80 rounded-2xl shadow-sm transition-all duration-200;
+  }
 
-/* Give the app a soft indigo canvas while keeping content cards crisp. */
-.min-h-screen.bg-slate-50 {
-  background-color: #f7f8ff;
-  background-image:
-    radial-gradient(ellipse at 8% 0%, rgba(99, 102, 241, 0.07), transparent 34rem),
-    radial-gradient(ellipse at 94% 18%, rgba(8, 145, 178, 0.06), transparent 28rem);
-}
+  .saas-card-interactive {
+    @apply bg-white border border-slate-200/80 rounded-2xl shadow-sm hover:shadow-md hover:border-indigo-200 transition-all duration-200;
+  }
 
-button,
-a {
-  -webkit-tap-highlight-color: transparent;
-}
+  .saas-input {
+    @apply w-full px-3.5 py-2.5 text-sm rounded-xl border border-slate-200 bg-white text-[#0F172A] placeholder:text-[#64748B]/70 focus:outline-none focus:border-[#4338CA] focus:ring-2 focus:ring-[#4338CA]/15 transition;
+  }
 
-button:focus-visible,
-a:focus-visible,
-input:focus-visible,
-select:focus-visible,
-textarea:focus-visible {
-  outline: 3px solid rgba(99, 102, 241, 0.35);
-  outline-offset: 2px;
-}
+  .saas-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-[#4338CA] hover:bg-[#3730A3] text-white text-sm font-semibold rounded-xl shadow-sm hover:shadow transition-all duration-150 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer;
+  }
 
-input,
-select,
-textarea {
-  accent-color: #4f46e5;
-}
-
-/* Shared cards lift gently on hover and gain a touch of depth. */
-.rounded-3xl.border-slate-200,
-.rounded-2xl.border-slate-200 {
-  box-shadow: 0 8px 24px rgba(30, 41, 59, 0.035);
-  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
-}
-
-.rounded-3xl.border-slate-200:hover,
-.rounded-2xl.border-slate-200:hover {
-  border-color: rgba(99, 102, 241, 0.24);
-  box-shadow: 0 14px 32px rgba(49, 46, 129, 0.08);
+  .saas-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-white hover:bg-slate-50 text-[#0F172A] border border-slate-200 text-sm font-semibold rounded-xl shadow-sm transition-all duration-150 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -73,6 +75,6 @@ textarea {
 .leaflet-container {
   width: 100%;
   height: 100%;
-  border-radius: 0.75rem;
+  border-radius: 1rem;
   z-index: 10;
 }

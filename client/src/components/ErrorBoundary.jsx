@@ -23,21 +23,20 @@ class ErrorBoundary extends React.Component {
   render() {
     if (this.state.hasError) {
       return (
-        <div className="min-h-screen bg-slate-50 flex flex-col items-center justify-center p-6 text-center font-sans">
-          <div className="w-16 h-16 rounded-2xl bg-rose-100 text-rose-600 flex items-center justify-center mx-auto mb-4">
-            <AlertTriangle className="w-8 h-8" />
+        <div className="min-h-screen bg-[#F8FAFC] flex flex-col items-center justify-center p-6 text-center font-sans">
+          <div className="bg-white border border-slate-200 rounded-2xl p-8 max-w-md w-full shadow-sm">
+            <div className="w-14 h-14 rounded-2xl bg-rose-50 text-[#F43F5E] flex items-center justify-center mx-auto mb-4 border border-rose-100">
+              <AlertTriangle className="w-7 h-7" />
+            </div>
+            <h2 className="text-xl font-bold text-[#0F172A] mb-2">Something went wrong</h2>
+            <p className="text-sm text-[#64748B] mb-6 leading-relaxed">
+              CampusSphere encountered an unexpected UI error. Your session and Campus Credits remain secure.
+            </p>
+            <button onClick={this.handleReset} className="saas-btn-primary w-full">
+              <RotateCcw className="w-4 h-4" />
+              <span>Reload Application</span>
+            </button>
           </div>
-          <h2 className="text-xl font-black text-slate-900 mb-2">Something went wrong</h2>
-          <p className="text-xs text-slate-600 max-w-md mb-6 leading-relaxed">
-            CampusSphere encountered an unexpected UI error. Your session and credits are secure.
-          </p>
-          <button
-            onClick={this.handleReset}
-            className="inline-flex items-center gap-2 px-5 py-2.5 bg-campus-primary text-white text-xs font-bold rounded-xl hover:bg-campus-teal transition shadow-sm"
-          >
-            <RotateCcw className="w-3.5 h-3.5" />
-            <span>Reload Application</span>
-          </button>
         </div>
       );
     }

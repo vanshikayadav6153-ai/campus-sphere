@@ -2,14 +2,14 @@ import React, { useMemo } from 'react';
 import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
-import { ExternalLink, ShieldCheck, MapPin } from 'lucide-react';
+import { ExternalLink, ShieldCheck } from 'lucide-react';
 
 export const createEmojiIcon = (emoji = '📍') => {
   return L.divIcon({
     className: 'custom-map-marker',
     html: `
       <div style="
-        background: #005F73;
+        background: #4338CA;
         width: 38px;
         height: 38px;
         border-radius: 50% 50% 50% 0;
@@ -17,7 +17,7 @@ export const createEmojiIcon = (emoji = '📍') => {
         display: flex;
         align-items: center;
         justify-content: center;
-        box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        box-shadow: 0 6px 14px rgba(67, 56, 202, 0.35);
         border: 2px solid white;
       ">
         <span style="transform: rotate(45deg); font-size: 18px; line-height: 1;">${emoji}</span>
@@ -39,7 +39,7 @@ const MapPreview = ({ zone, height = '200px' }) => {
   const googleMapsUrl = `https://www.google.com/maps/search/?api=1&query=${lat},${lng}`;
 
   return (
-    <div className="rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-xs">
+    <div className="rounded-2xl overflow-hidden border border-slate-200/80 bg-white shadow-sm">
       <div style={{ height, width: '100%' }} className="relative z-0">
         <MapContainer
           center={[lat, lng]}
@@ -58,8 +58,8 @@ const MapPreview = ({ zone, height = '200px' }) => {
           <Marker position={[lat, lng]} icon={icon}>
             <Popup>
               <div className="text-xs font-sans">
-                <p className="font-bold text-slate-900">{zone.name}</p>
-                <p className="text-[11px] text-slate-500 mt-0.5">{zone.safetyNote}</p>
+                <p className="font-bold text-[#0F172A]">{zone.name}</p>
+                <p className="text-[11px] text-[#64748B] mt-0.5">{zone.safetyNote}</p>
               </div>
             </Popup>
           </Marker>
@@ -67,13 +67,13 @@ const MapPreview = ({ zone, height = '200px' }) => {
       </div>
 
       {/* Zone Info Footer with Google Maps Link */}
-      <div className="p-3 bg-slate-50 border-t border-slate-200 flex items-center justify-between text-xs">
-        <div className="flex items-center gap-2 truncate">
+      <div className="p-3.5 bg-[#F8FAFC] border-t border-slate-200/80 flex items-center justify-between text-xs">
+        <div className="flex items-center gap-2.5 truncate">
           <span className="text-base">{zone.icon || '📍'}</span>
           <div className="truncate">
-            <p className="font-bold text-slate-800 truncate">{zone.name}</p>
-            <p className="text-[11px] text-slate-500 flex items-center gap-1">
-              <ShieldCheck className="w-3 h-3 text-emerald-600 shrink-0" />
+            <p className="font-bold text-[#0F172A] truncate">{zone.name}</p>
+            <p className="text-[11px] text-[#64748B] flex items-center gap-1">
+              <ShieldCheck className="w-3.5 h-3.5 text-[#10B981] shrink-0" />
               <span className="truncate">{zone.safetyNote || 'Guarded Safe Zone'}</span>
             </p>
           </div>
@@ -83,7 +83,7 @@ const MapPreview = ({ zone, height = '200px' }) => {
           href={googleMapsUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100 text-campus-primary text-[11px] font-bold transition shrink-0 ml-2"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border border-slate-200 hover:border-indigo-200 hover:bg-indigo-50 text-[#4338CA] text-[11px] font-semibold transition-colors shrink-0 ml-2"
         >
           <span>Google Maps</span>
           <ExternalLink className="w-3 h-3" />

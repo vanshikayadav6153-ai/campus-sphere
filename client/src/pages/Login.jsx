@@ -1,6 +1,14 @@
 import React, { useState } from 'react';
-import { useSearchParams, Navigate, useNavigate } from 'react-router-dom';
-import { ShieldAlert, ShieldCheck, ArrowRight, Sparkles, AlertCircle } from 'lucide-react';
+import { useSearchParams, Navigate, useNavigate, Link } from 'react-router-dom';
+import {
+  ShieldAlert,
+  ShieldCheck,
+  ArrowRight,
+  Sparkles,
+  AlertCircle,
+  GraduationCap,
+  ArrowLeft,
+} from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { API } from '../services/api';
 
@@ -27,7 +35,7 @@ const Login = () => {
       window.location.href = `${API}/api/auth/google`;
       return;
     }
-    // On standalone Vercel preview without live backend, authenticate seamlessly
+    // On standalone preview without live backend, authenticate seamlessly
     setIsDevLoading(true);
     try {
       await devLogin('student@gmail.com', 'Vanshika Yadav');
@@ -54,51 +62,65 @@ const Login = () => {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50 flex flex-col justify-center py-12 sm:px-6 lg:px-8 px-4">
+    <div className="min-h-screen bg-[#F8FAFC] flex flex-col justify-center py-12 px-4 sm:px-6 lg:px-8 font-sans relative">
+      <div className="max-w-md w-full mx-auto mb-4">
+        <Link
+          to="/"
+          className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#64748B] hover:text-[#4338CA] transition-colors"
+        >
+          <ArrowLeft className="w-3.5 h-3.5" />
+          <span>Back to Home</span>
+        </Link>
+      </div>
+
       <div className="sm:mx-auto sm:w-full sm:max-w-md text-center">
-        <div className="w-14 h-14 rounded-2xl bg-campus-primary text-white flex items-center justify-center mx-auto shadow-md text-2xl font-black mb-4">
-          🎓
+        <div className="w-12 h-12 rounded-2xl bg-[#4338CA] text-white flex items-center justify-center mx-auto shadow-sm mb-4">
+          <GraduationCap className="w-6 h-6" />
         </div>
-        <h2 className="text-3xl font-black tracking-tight text-slate-900">
-          CampusSphere
-        </h2>
-        <p className="mt-2 text-sm text-slate-600 font-medium">
-          A hyper-gated student marketplace & cashless skill-barter network
+        <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-[#0F172A]">
+          Welcome to CampusSphere
+        </h1>
+        <p className="mt-1.5 text-sm text-[#64748B]">
+          Sign in with your verified campus account to continue
         </p>
       </div>
 
-      <div className="mt-8 sm:mx-auto sm:w-full sm:max-w-md">
-        <div className="bg-white py-8 px-6 shadow-xl shadow-slate-200/50 rounded-3xl border border-slate-200 sm:px-10">
+      <div className="mt-7 sm:mx-auto sm:w-full sm:max-w-md">
+        <div className="bg-white py-8 px-6 sm:px-8 shadow-sm rounded-2xl border border-slate-200/80">
           {/* Domain Error Notice */}
           {errorParam === 'domain' && (
-            <div className="mb-6 p-4 rounded-2xl bg-rose-50 border border-rose-200 flex items-start gap-3 text-rose-800">
-              <ShieldAlert className="w-5 h-5 text-rose-600 shrink-0 mt-0.5" />
-              <div className="text-sm">
+            <div className="mb-5 p-3.5 rounded-xl bg-rose-50 border border-rose-200 flex items-start gap-3 text-rose-900">
+              <ShieldAlert className="w-5 h-5 text-[#F43F5E] shrink-0 mt-0.5" />
+              <div className="text-xs">
                 <p className="font-bold">Access Restricted</p>
                 <p className="mt-0.5 text-rose-700 leading-relaxed">
-                  Only email addresses ending with <strong className="font-mono bg-rose-100 px-1.5 py-0.5 rounded">@gmail.com</strong> are authorized to enter CampusSphere.
+                  Only email addresses ending with{' '}
+                  <strong className="font-mono bg-rose-100 px-1.5 py-0.5 rounded">@gmail.com</strong>{' '}
+                  are authorized to enter CampusSphere.
                 </p>
               </div>
             </div>
           )}
 
           {errorParam && errorParam !== 'domain' && (
-            <div className="mb-6 p-4 rounded-2xl bg-amber-50 border border-amber-200 flex items-start gap-3 text-amber-800">
-              <AlertCircle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
-              <div className="text-sm">
+            <div className="mb-5 p-3.5 rounded-xl bg-amber-50 border border-amber-200 flex items-start gap-3 text-amber-900">
+              <AlertCircle className="w-5 h-5 text-[#F59E0B] shrink-0 mt-0.5" />
+              <div className="text-xs">
                 <p className="font-bold">Authentication Notice</p>
-                <p className="mt-0.5 text-amber-700">An error occurred during authentication. Please try again.</p>
+                <p className="mt-0.5 text-amber-700">
+                  An error occurred during authentication. Please try again.
+                </p>
               </div>
             </div>
           )}
 
           {/* Institutional Gating Badge */}
-          <div className="mb-6 p-3 rounded-xl bg-campus-sand/40 border border-campus-teal/20 flex items-center justify-between text-xs">
-            <span className="font-bold text-campus-dark flex items-center gap-1.5">
-              <ShieldCheck className="w-4 h-4 text-campus-teal" />
+          <div className="mb-6 p-3 rounded-xl bg-slate-50 border border-slate-200/80 flex items-center justify-between text-xs">
+            <span className="font-semibold text-[#0F172A] flex items-center gap-1.5">
+              <ShieldCheck className="w-4 h-4 text-[#10B981]" />
               Domain-Gated Access
             </span>
-            <span className="font-mono font-semibold px-2 py-0.5 rounded-md bg-white text-campus-primary border border-slate-200">
+            <span className="font-mono font-semibold px-2.5 py-0.5 rounded-lg bg-white text-[#4338CA] border border-indigo-100">
               @gmail.com
             </span>
           </div>
@@ -108,9 +130,9 @@ const Login = () => {
             type="button"
             onClick={handleGoogleClick}
             disabled={isDevLoading}
-            className="w-full flex items-center justify-center gap-3 py-3.5 px-4 border border-slate-300 rounded-2xl shadow-sm bg-white hover:bg-slate-50 text-slate-800 font-bold text-sm transition hover:shadow-md cursor-pointer group disabled:opacity-60"
+            className="w-full flex items-center justify-center gap-3 py-3 px-4 border border-slate-200 rounded-xl shadow-sm bg-white hover:bg-slate-50 text-[#0F172A] font-semibold text-sm transition-all cursor-pointer group disabled:opacity-60"
           >
-            <svg className="w-5 h-5" viewBox="0 0 24 24">
+            <svg className="w-5 h-5 shrink-0" viewBox="0 0 24 24">
               <path
                 fill="#4285F4"
                 d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
@@ -129,14 +151,16 @@ const Login = () => {
               />
             </svg>
             <span>{isDevLoading ? 'Authenticating with Google...' : 'Continue with Google'}</span>
-            <ArrowRight className="w-4 h-4 text-slate-400 group-hover:translate-x-0.5 transition-transform ml-auto" />
+            <ArrowRight className="w-4 h-4 text-[#64748B] group-hover:translate-x-0.5 transition-transform ml-auto" />
           </button>
 
-          {/* Quick 1-Click Instant Demo Login (For immediate evaluator access) */}
-          <div className="mt-4">
+          {/* Quick 1-Click Instant Demo Login */}
+          <div className="mt-3">
             <button
+              type="button"
               onClick={async () => {
                 setIsDevLoading(true);
+                setDevError('');
                 try {
                   await devLogin('student@gmail.com', 'Vanshika Yadav');
                   navigate('/dashboard');
@@ -147,58 +171,65 @@ const Login = () => {
                 }
               }}
               disabled={isDevLoading}
-              className="w-full flex items-center justify-center gap-2.5 py-3 px-4 bg-gradient-to-r from-campus-primary to-campus-teal text-white rounded-2xl font-bold text-xs shadow-md hover:opacity-95 transition cursor-pointer"
+              className="saas-btn-primary w-full py-3 text-xs"
             >
-              <Sparkles className="w-4 h-4 text-amber-300" />
+              <Sparkles className="w-4 h-4 text-cyan-200" />
               <span>{isDevLoading ? 'Logging In...' : 'Instant Demo Login (student@gmail.com)'}</span>
             </button>
           </div>
 
           {/* First Login Perk Banner */}
           <div className="mt-6 text-center">
-            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-campus-teal bg-campus-teal/10 px-3 py-1.5 rounded-full">
-              <Sparkles className="w-3.5 h-3.5" />
-              New users receive 10 starting campus credits automatically!
+            <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#4338CA] bg-indigo-50 border border-indigo-100 px-3 py-1.5 rounded-full">
+              <Sparkles className="w-3.5 h-3.5 text-[#7C3AED]" />
+              New users receive 10 starting Campus Credits automatically
             </span>
           </div>
 
-          {/* Dev Test Helper (Allows immediate domain gating test even with mock Google client secrets) */}
-          <div className="mt-8 pt-6 border-t border-slate-200">
+          {/* Dev Test Helper */}
+          <div className="mt-7 pt-5 border-t border-slate-100">
             <details className="text-xs">
-              <summary className="font-semibold text-slate-500 cursor-pointer hover:text-slate-800 transition">
-                🛠️ Quick Dev Domain Tester (Click to expand)
+              <summary className="font-semibold text-[#64748B] cursor-pointer hover:text-[#0F172A] transition-colors select-none">
+                Quick Dev Domain Tester
               </summary>
-              <form onSubmit={handleDevSubmit} className="mt-3 space-y-3 bg-slate-50 p-3 rounded-xl border border-slate-200">
-                <p className="text-[11px] text-slate-500">
-                  Test domain gating without waiting for live Google Console keys:
+              <form
+                onSubmit={handleDevSubmit}
+                className="mt-3 space-y-3 bg-[#F8FAFC] p-4 rounded-xl border border-slate-200/80"
+              >
+                <p className="text-[11px] text-[#64748B]">
+                  Test domain gating directly without waiting for Google Console keys:
                 </p>
                 <div>
-                  <label className="block text-[11px] font-bold text-slate-700">Test Email</label>
+                  <label className="block text-[11px] font-semibold text-[#0F172A] mb-1">
+                    Test Email
+                  </label>
                   <input
                     type="email"
                     value={devEmail}
                     onChange={(e) => setDevEmail(e.target.value)}
                     placeholder="e.g. user@gmail.com vs user@yahoo.com"
-                    className="w-full mt-1 px-2.5 py-1.5 text-xs rounded-lg border border-slate-300 bg-white"
+                    className="saas-input py-2 text-xs"
                     required
                   />
                 </div>
                 <div>
-                  <label className="block text-[11px] font-bold text-slate-700">Display Name</label>
+                  <label className="block text-[11px] font-semibold text-[#0F172A] mb-1">
+                    Display Name
+                  </label>
                   <input
                     type="text"
                     value={devName}
                     onChange={(e) => setDevName(e.target.value)}
-                    className="w-full mt-1 px-2.5 py-1.5 text-xs rounded-lg border border-slate-300 bg-white"
+                    className="saas-input py-2 text-xs"
                   />
                 </div>
                 {devError && (
-                  <p className="text-[11px] text-rose-600 font-semibold">{devError}</p>
+                  <p className="text-[11px] text-[#F43F5E] font-semibold">{devError}</p>
                 )}
                 <button
                   type="submit"
                   disabled={isDevLoading}
-                  className="w-full py-2 bg-campus-primary hover:bg-campus-teal text-white font-bold rounded-lg transition"
+                  className="saas-btn-primary w-full py-2 text-xs"
                 >
                   {isDevLoading ? 'Verifying Domain...' : 'Simulate Login'}
                 </button>

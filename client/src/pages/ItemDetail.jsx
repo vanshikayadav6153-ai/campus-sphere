@@ -7,15 +7,11 @@ import { useToast } from '../context/ToastContext';
 import MapPreview from '../components/MapPreview';
 import {
   ArrowLeft,
-  Tag,
   ShieldCheck,
   Package,
-  Calendar,
   Edit3,
   Trash2,
-  ExternalLink,
   MapPin,
-  CheckCircle2,
 } from 'lucide-react';
 
 const ItemDetail = () => {
@@ -73,13 +69,13 @@ const ItemDetail = () => {
   const isOwner = user && item && item.owner && (user._id === item.owner._id || user._id === item.owner);
 
   return (
-    <div className="min-h-screen bg-slate-50 flex flex-col font-sans">
+    <div className="min-h-screen bg-[#F8FAFC] flex flex-col font-sans text-[#0F172A]">
       <Navbar />
 
       <main className="flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <Link
           to="/marketplace"
-          className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-500 hover:text-campus-primary transition mb-6"
+          className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#64748B] hover:text-[#4338CA] transition-colors mb-6"
         >
           <ArrowLeft className="w-4 h-4" />
           <span>Back to Marketplace</span>
@@ -87,13 +83,13 @@ const ItemDetail = () => {
 
         {loading && (
           <div className="py-24 flex flex-col items-center justify-center">
-            <div className="w-10 h-10 border-4 border-campus-teal border-t-transparent rounded-full animate-spin mb-3" />
-            <p className="text-xs font-semibold text-slate-500">Loading item details...</p>
+            <div className="w-9 h-9 border-[3px] border-[#4338CA] border-t-transparent rounded-full animate-spin mb-3" />
+            <p className="text-xs font-semibold text-[#64748B]">Loading item details...</p>
           </div>
         )}
 
         {!loading && error && (
-          <div className="bg-rose-50 border border-rose-200 text-rose-700 p-8 rounded-3xl text-center">
+          <div className="bg-rose-50 border border-rose-200 text-[#F43F5E] p-8 rounded-2xl text-center">
             <p className="font-bold text-sm mb-1">Listing Error</p>
             <p className="text-xs">{error}</p>
           </div>
@@ -101,10 +97,10 @@ const ItemDetail = () => {
 
         {!loading && !error && item && (
           <div className="space-y-6">
-            <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+            <div className="saas-card p-6 sm:p-8">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 {/* Images */}
-                <div className="rounded-2xl overflow-hidden bg-slate-100 flex items-center justify-center min-h-[280px]">
+                <div className="rounded-2xl overflow-hidden bg-slate-100 border border-slate-200/80 flex items-center justify-center min-h-[280px]">
                   {item.images && item.images.length > 0 && item.images[0] ? (
                     <img
                       src={item.images[0]}
@@ -114,7 +110,7 @@ const ItemDetail = () => {
                   ) : (
                     <div className="flex flex-col items-center text-slate-300 py-16">
                       <Package className="w-14 h-14" />
-                      <span className="text-xs text-slate-400 mt-2">No photo uploaded</span>
+                      <span className="text-xs text-[#64748B] mt-2 font-medium">No photo uploaded</span>
                     </div>
                   )}
                 </div>
@@ -122,46 +118,52 @@ const ItemDetail = () => {
                 {/* Details */}
                 <div className="flex flex-col justify-between">
                   <div>
-                    <div className="flex items-center gap-2 mb-3">
+                    <div className="flex flex-wrap items-center gap-2 mb-3">
                       <span
-                        className={`text-xs font-black uppercase px-2.5 py-0.5 rounded-full ${
+                        className={`text-[11px] font-bold uppercase px-2.5 py-0.5 rounded-full border ${
                           item.status === 'available'
-                            ? 'bg-emerald-100 text-emerald-800 border border-emerald-300'
+                            ? 'bg-emerald-50 text-[#10B981] border-emerald-200'
                             : item.status === 'reserved'
-                            ? 'bg-amber-100 text-amber-800 border border-amber-300'
-                            : 'bg-slate-200 text-slate-700 border border-slate-300'
+                            ? 'bg-amber-50 text-[#F59E0B] border-amber-200'
+                            : 'bg-slate-100 text-[#64748B] border-slate-200'
                         }`}
                       >
                         {item.status}
                       </span>
-                      <span className="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">
+                      <span
+                        className={`text-[11px] font-bold uppercase px-2.5 py-0.5 rounded-md ${
+                          item.type === 'rent'
+                            ? 'bg-violet-50 text-[#7C3AED] border border-violet-100'
+                            : 'bg-indigo-50 text-[#4338CA] border border-indigo-100'
+                        }`}
+                      >
                         {item.type === 'rent' ? 'For Rent' : 'For Sale'}
                       </span>
-                      <span className="text-xs font-bold text-slate-400 capitalize">
+                      <span className="text-xs font-medium text-[#64748B] capitalize">
                         {item.category}
                       </span>
                     </div>
 
-                    <h1 className="text-2xl font-black text-slate-900 mb-2 leading-tight">
+                    <h1 className="text-2xl font-bold text-[#0F172A] mb-2 leading-tight">
                       {item.title}
                     </h1>
 
-                    <div className="text-3xl font-black text-slate-900 mb-4">
+                    <div className="text-3xl font-bold text-[#0F172A] mb-5 tabular-nums">
                       {item.type === 'rent' ? (
                         <span>
                           ₹{item.rentPerDay}{' '}
-                          <span className="text-sm font-semibold text-slate-500">/day</span>
+                          <span className="text-sm font-medium text-[#64748B]">/day</span>
                         </span>
                       ) : (
                         <span>₹{item.price}</span>
                       )}
                     </div>
 
-                    <div className="border-t border-slate-100 pt-3">
-                      <h3 className="text-xs font-bold uppercase text-slate-400 tracking-wider mb-1">
+                    <div className="border-t border-slate-100 pt-4">
+                      <h3 className="text-[11px] font-bold uppercase text-[#64748B] tracking-wider mb-1.5">
                         Description
                       </h3>
-                      <p className="text-xs text-slate-600 leading-relaxed whitespace-pre-line">
+                      <p className="text-sm text-[#64748B] leading-relaxed whitespace-pre-line">
                         {item.description || 'No additional description provided.'}
                       </p>
                     </div>
@@ -169,24 +171,31 @@ const ItemDetail = () => {
 
                   {/* Seller Status Controls */}
                   {isOwner ? (
-                    <div className="mt-6 pt-4 border-t border-slate-100 bg-slate-50 p-4 rounded-2xl">
-                      <label className="block text-xs font-bold text-slate-700 mb-2">
-                        Manage Item Status (Seller Control):
+                    <div className="mt-6 pt-4 border-t border-slate-100 bg-[#F8FAFC] p-4 rounded-xl border border-slate-200/80">
+                      <label className="block text-xs font-semibold text-[#0F172A] mb-2">
+                        Manage Item Status (Seller Control)
                       </label>
                       <div className="flex items-center gap-2">
                         <select
                           value={item.status}
                           disabled={updatingStatus}
                           onChange={(e) => handleStatusChange(e.target.value)}
-                          className="flex-1 py-2 px-3 text-xs font-bold rounded-xl border border-slate-300 bg-white"
+                          className="saas-input py-2 text-xs font-semibold flex-1"
                         >
                           <option value="available">Available (Active in search)</option>
                           <option value="reserved">Reserved (Meeting arranged)</option>
                           <option value="sold">Sold (Mark as completed)</option>
                         </select>
+                        <Link
+                          to={`/marketplace/${item._id}/edit`}
+                          className="p-2 text-[#4338CA] hover:bg-indigo-50 rounded-xl border border-indigo-200 bg-white transition-colors"
+                          title="Edit Listing"
+                        >
+                          <Edit3 className="w-4 h-4" />
+                        </Link>
                         <button
                           onClick={handleDelete}
-                          className="p-2 text-rose-600 hover:bg-rose-50 rounded-xl border border-rose-200 transition"
+                          className="p-2 text-[#F43F5E] hover:bg-rose-50 rounded-xl border border-rose-200 bg-white transition-colors cursor-pointer"
                           title="Delete Listing"
                         >
                           <Trash2 className="w-4 h-4" />
@@ -195,8 +204,8 @@ const ItemDetail = () => {
                     </div>
                   ) : (
                     <div className="mt-6 pt-4 border-t border-slate-100">
-                      <div className="p-3 bg-emerald-50 rounded-2xl border border-emerald-200 text-xs text-emerald-800 flex items-center gap-2">
-                        <ShieldCheck className="w-5 h-5 text-emerald-600 shrink-0" />
+                      <div className="p-3.5 bg-emerald-50/80 rounded-xl border border-emerald-200 text-xs text-emerald-900 flex items-center gap-2.5">
+                        <ShieldCheck className="w-5 h-5 text-[#10B981] shrink-0" />
                         <span>
                           Campus Gated Trade: Arrange physical meetup at the verified safe zone below.
                         </span>
@@ -210,8 +219,8 @@ const ItemDetail = () => {
             {/* Safe Zone Preview */}
             {item.safeZone && (
               <div>
-                <h3 className="font-extrabold text-sm text-slate-900 mb-3 flex items-center gap-1.5">
-                  <MapPin className="w-4 h-4 text-campus-teal" />
+                <h3 className="font-bold text-sm text-[#0F172A] mb-3 flex items-center gap-1.5">
+                  <MapPin className="w-4 h-4 text-[#06B6D4]" />
                   <span>Designated Safe Pickup Zone</span>
                 </h3>
                 <MapPreview zone={item.safeZone} height="220px" />
