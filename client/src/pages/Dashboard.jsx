@@ -100,29 +100,37 @@ const Dashboard = () => {
       <Navbar />
 
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
-        {/* Top Greeting & Pending Alert */}
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div>
-            <div className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-[#4338CA] bg-indigo-50 border border-indigo-100 px-2.5 py-0.5 rounded-full mb-2">
-              <ShieldCheck className="w-3.5 h-3.5 text-[#10B981]" />
+        {/* Top Greeting Banner */}
+        <div className="saas-page-header flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="relative z-10">
+            <div className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-indigo-100 bg-white/15 backdrop-blur-sm border border-white/20 px-3 py-1 rounded-full mb-3">
+              <ShieldCheck className="w-3.5 h-3.5 text-emerald-300" />
               <span>Verified Student Workspace</span>
             </div>
-            <h1 className="text-2xl sm:text-3xl font-bold text-[#0F172A] tracking-tight">
+            <h1 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
               Welcome back, {user?.name?.split(' ')[0] || 'Student'}
             </h1>
-            <p className="text-sm text-[#64748B] mt-0.5">
+            <p className="text-sm text-indigo-100 mt-1">
               Manage your Campus Credits, active barter requests, and campus listings.
             </p>
           </div>
 
-          {stats?.pendingIncomingRequests > 0 && (
+          {stats?.pendingIncomingRequests > 0 ? (
             <Link
               to="/requests"
-              className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 font-semibold text-xs transition-colors self-start sm:self-auto shadow-sm"
+              className="relative z-10 inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-white text-[#4338CA] hover:bg-indigo-50 font-bold text-xs transition-colors self-start sm:self-auto shadow-md"
             >
               <AlertCircle className="w-4 h-4 text-[#F59E0B] shrink-0" />
               <span>{stats.pendingIncomingRequests} Pending Barter Requests</span>
-              <ChevronRight className="w-4 h-4 text-amber-700" />
+              <ChevronRight className="w-4 h-4" />
+            </Link>
+          ) : (
+            <Link
+              to="/marketplace/create"
+              className="relative z-10 inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white font-semibold text-xs transition-colors self-start sm:self-auto backdrop-blur-sm"
+            >
+              <Plus className="w-4 h-4" />
+              <span>Create New Listing</span>
             </Link>
           )}
         </div>

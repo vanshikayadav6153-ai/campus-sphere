@@ -37,20 +37,17 @@ const Navbar = () => {
   const visibleLinks = navLinks.filter((link) => !link.authOnly || Boolean(user));
 
   return (
-    <header className="bg-white/95 backdrop-blur-md border-b border-slate-200/80 sticky top-0 z-40">
+    <header className="bg-white/85 backdrop-blur-lg border-b border-slate-200/80 sticky top-0 z-40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
         {/* Brand */}
-        <div className="flex items-center gap-8">
+        <div className="flex items-center gap-7">
           <Link to={user ? '/dashboard' : '/'} className="flex items-center gap-2.5 group shrink-0">
-            <div className="w-9 h-9 rounded-xl bg-[#4338CA] text-white flex items-center justify-center shadow-sm group-hover:bg-[#3730A3] transition-colors">
+            <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#4338CA] to-[#7C3AED] text-white flex items-center justify-center shadow-sm group-hover:shadow-md transition-all">
               <GraduationCap className="w-5 h-5" />
             </div>
             <div className="flex items-center gap-2">
               <span className="font-bold text-base sm:text-lg text-[#0F172A] tracking-tight">
-                CampusSphere
-              </span>
-              <span className="hidden xl:inline-flex items-center px-2 py-0.5 rounded-md text-[10px] font-semibold bg-indigo-50 text-[#4338CA] border border-indigo-100">
-                Campus Network
+                Campus<span className="text-[#4338CA]">Sphere</span>
               </span>
             </div>
           </Link>
@@ -66,7 +63,7 @@ const Navbar = () => {
                   to={link.to}
                   className={`flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold transition-all duration-150 ${
                     active
-                      ? 'bg-indigo-50 text-[#4338CA]'
+                      ? 'bg-indigo-50 text-[#4338CA] shadow-[inset_0_0_0_1px_rgba(67,56,202,0.15)]'
                       : 'text-[#64748B] hover:text-[#0F172A] hover:bg-slate-100/80'
                   }`}
                 >
@@ -85,7 +82,7 @@ const Navbar = () => {
               {/* Credits Badge */}
               <Link
                 to="/ledger"
-                className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-50/90 border border-amber-200/80 text-amber-900 hover:bg-amber-100/80 transition-colors"
+                className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-gradient-to-r from-amber-50 to-orange-50/70 border border-amber-200/80 text-amber-900 hover:border-amber-300 transition-colors"
                 title={`${user.credits} available credits, ${user.heldCredits || 0} in escrow hold`}
               >
                 <Coins className="w-4 h-4 text-[#F59E0B]" />
@@ -130,10 +127,7 @@ const Navbar = () => {
               </div>
             </>
           ) : (
-            <Link
-              to="/login"
-              className="saas-btn-primary text-xs px-4 py-2"
-            >
+            <Link to="/login" className="saas-btn-primary text-xs px-4 py-2">
               Sign In
             </Link>
           )}
@@ -162,7 +156,7 @@ const Navbar = () => {
                 onClick={() => setMobileMenuOpen(false)}
                 className={`flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-colors ${
                   active
-                    ? 'bg-[#4338CA] text-white'
+                    ? 'bg-gradient-to-r from-[#4338CA] to-[#7C3AED] text-white'
                     : 'text-[#0F172A] hover:bg-slate-100'
                 }`}
               >

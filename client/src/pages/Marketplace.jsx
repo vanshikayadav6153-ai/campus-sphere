@@ -88,23 +88,23 @@ const Marketplace = () => {
 
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
         {/* Header Banner */}
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-7">
+        <div className="saas-page-header flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
           <div>
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-50 text-[#4338CA] border border-indigo-100 text-[11px] font-bold uppercase tracking-wider mb-2">
-              <ShoppingBag className="w-3.5 h-3.5" />
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm border border-white/20 text-indigo-100 text-[11px] font-bold uppercase tracking-wider mb-2.5">
+              <ShoppingBag className="w-3.5 h-3.5 text-cyan-300" />
               Circular Campus Marketplace
             </div>
-            <h1 className="text-2xl sm:text-3xl font-bold text-[#0F172A] tracking-tight">
+            <h1 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
               Student Gear & Hostel Utilities
             </h1>
-            <p className="text-sm text-[#64748B] mt-1 max-w-xl">
+            <p className="text-sm text-indigo-100 mt-1 max-w-xl">
               Buy, sell, or rent irons, cookers, textbooks, and lab coats. Handover safely at verified campus safe zones.
             </p>
           </div>
 
           <Link
             to="/marketplace/create"
-            className="saas-btn-primary self-start md:self-auto"
+            className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-white text-[#4338CA] hover:bg-indigo-50 text-sm font-bold rounded-xl shadow-md transition-colors self-start md:self-auto shrink-0"
           >
             <Plus className="w-4 h-4" />
             <span>List an Item</span>

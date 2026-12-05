@@ -102,21 +102,24 @@ const Skills = () => {
 
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
         {/* Header */}
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-7">
+        <div className="saas-page-header flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
           <div>
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-violet-50 text-[#7C3AED] border border-violet-100 text-[11px] font-bold uppercase tracking-wider mb-2">
-              <Sparkles className="w-3.5 h-3.5" />
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm border border-white/20 text-indigo-100 text-[11px] font-bold uppercase tracking-wider mb-2.5">
+              <Sparkles className="w-3.5 h-3.5 text-cyan-300" />
               Cashless Peer Skill Exchange
             </div>
-            <h1 className="text-2xl sm:text-3xl font-bold text-[#0F172A] tracking-tight">
+            <h1 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
               Campus Skill Barter
             </h1>
-            <p className="text-sm text-[#64748B] mt-1 max-w-xl">
+            <p className="text-sm text-indigo-100 mt-1 max-w-xl">
               Exchange your skills for peer mentorship without spending cash. Trade Campus Credits per hour safely.
             </p>
           </div>
 
-          <Link to="/skills/create" className="saas-btn-primary self-start md:self-auto">
+          <Link
+            to="/skills/create"
+            className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-white text-[#4338CA] hover:bg-indigo-50 text-sm font-bold rounded-xl shadow-md transition-colors self-start md:self-auto shrink-0"
+          >
             <Plus className="w-4 h-4" />
             <span>Post a Skill</span>
           </Link>

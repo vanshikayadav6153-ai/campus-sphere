@@ -10,6 +10,10 @@
     -moz-osx-font-smoothing: grayscale;
     color: #0F172A;
     background-color: #F8FAFC;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 15% -10%, rgba(67, 56, 202, 0.06), transparent),
+      radial-gradient(ellipse 60% 50% at 85% 0%, rgba(124, 58, 237, 0.05), transparent);
+    background-attachment: fixed;
   }
 
   ::selection {
@@ -40,11 +44,15 @@
 
 @layer components {
   .saas-card {
-    @apply bg-white border border-slate-200/80 rounded-2xl shadow-sm transition-all duration-200;
+    @apply bg-white/95 backdrop-blur-sm border border-slate-200/80 rounded-2xl shadow-[0_4px_20px_-4px_rgba(15,23,42,0.05)] transition-all duration-200;
   }
 
   .saas-card-interactive {
-    @apply bg-white border border-slate-200/80 rounded-2xl shadow-sm hover:shadow-md hover:border-indigo-200 transition-all duration-200;
+    @apply bg-white/95 backdrop-blur-sm border border-slate-200/80 rounded-2xl shadow-[0_4px_20px_-4px_rgba(15,23,42,0.05)] hover:shadow-[0_14px_30px_-8px_rgba(67,56,202,0.16)] hover:border-indigo-200 hover:-translate-y-0.5 transition-all duration-200;
+  }
+
+  .saas-glass {
+    @apply bg-white/80 backdrop-blur-md border border-white/60 shadow-[0_12px_32px_-8px_rgba(67,56,202,0.18)];
   }
 
   .saas-input {
@@ -52,11 +60,15 @@
   }
 
   .saas-btn-primary {
-    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-[#4338CA] hover:bg-[#3730A3] text-white text-sm font-semibold rounded-xl shadow-sm hover:shadow transition-all duration-150 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer;
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-gradient-to-r from-[#4338CA] to-[#5B21B6] hover:from-[#3730A3] hover:to-[#4C1D95] text-white text-sm font-semibold rounded-xl shadow-[0_4px_14px_0_rgba(67,56,202,0.3)] hover:shadow-[0_6px_20px_rgba(67,56,202,0.38)] transition-all duration-150 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer;
   }
 
   .saas-btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-white hover:bg-slate-50 text-[#0F172A] border border-slate-200 text-sm font-semibold rounded-xl shadow-sm transition-all duration-150 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer;
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-white hover:bg-slate-50 text-[#0F172A] border border-slate-200 hover:border-indigo-200 text-sm font-semibold rounded-xl shadow-sm transition-all duration-150 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer;
+  }
+
+  .saas-page-header {
+    @apply relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#4338CA] via-[#5B21B6] to-[#7C3AED] text-white p-6 sm:p-8 shadow-[0_12px_32px_-8px_rgba(67,56,202,0.35)];
   }
 }
 

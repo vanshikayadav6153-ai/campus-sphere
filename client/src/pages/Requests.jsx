@@ -57,15 +57,15 @@ const Requests = () => {
       <Navbar />
 
       <main className="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <div className="mb-7">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-50 text-[#4338CA] border border-indigo-100 text-[11px] font-bold uppercase tracking-wider mb-2">
-            <Repeat className="w-3.5 h-3.5" />
+        <div className="saas-page-header mb-6">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm border border-white/20 text-indigo-100 text-[11px] font-bold uppercase tracking-wider mb-2.5">
+            <Repeat className="w-3.5 h-3.5 text-cyan-300" />
             Campus Escrow & Double Confirmation
           </div>
-          <h1 className="text-2xl sm:text-3xl font-bold text-[#0F172A] tracking-tight">
+          <h1 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
             Barter Session Requests
           </h1>
-          <p className="text-sm text-[#64748B] mt-1">
+          <p className="text-sm text-indigo-100 mt-1">
             Accept session requests, hold credits safely in escrow, and confirm completion together.
           </p>
         </div>
